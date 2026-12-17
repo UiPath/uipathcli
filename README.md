@@ -6,8 +6,6 @@
 
 # uipathcli
 
-The uipathcli project is a command line interface to simplify, script and automate API calls for UiPath services. The CLI works on Windows, Linux and macOS.
-
 > [!WARNING]
 > **uipathcli is in maintenance mode.** New development happens in the unified UiPath CLI, `uip`. Use `uip` for new projects.
 >
@@ -20,6 +18,8 @@ The uipathcli project is a command line interface to simplify, script and automa
 > or run the installer: `curl -fsSL https://download.uipath.com/uipath-cli/install.sh | bash` (macOS, Linux) or `irm https://download.uipath.com/uipath-cli/install.ps1 | iex` (Windows). See [@uipath/cli on npm](https://www.npmjs.com/package/@uipath/cli).
 >
 > `uip` does not yet cover every uipathcli command, for example the Document Understanding commands. Existing uipathcli releases stay available for download.
+
+The uipathcli project is a command line interface to simplify, script and automate API calls for UiPath services. The CLI works on Windows, Linux and macOS.
 
 <img src="https://raw.githubusercontent.com/UiPath/uipathcli/main/documentation/images/getting_started_uipath.gif" />
 
