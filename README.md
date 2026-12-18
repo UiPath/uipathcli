@@ -6,10 +6,20 @@
 
 # uipathcli
 
-The uipathcli project is a command line interface to simplify, script and automate API calls for UiPath services. The CLI works on Windows, Linux and macOS.
+> [!WARNING]
+> **uipathcli is in maintenance mode.** New development happens in the unified UiPath CLI, `uip`. Use `uip` for new projects.
+>
+> Install `uip`:
+>
+> ```bash
+> npm install -g @uipath/cli
+> ```
+>
+> or run the installer: `curl -fsSL https://download.uipath.com/uipath-cli/install.sh | bash` (macOS, Linux) or `irm https://download.uipath.com/uipath-cli/install.ps1 | iex` (Windows). See [@uipath/cli on npm](https://www.npmjs.com/package/@uipath/cli).
+>
+> `uip` does not yet cover every uipathcli command, for example the Document Understanding commands. Existing uipathcli releases stay available for download.
 
-**Note:** This is the **UiPath Platform CLI** (`uipath`) for scripting and automating UiPath Cloud API calls (Orchestrator, Document Understanding, AI Center, etc.).
-If you are looking for the CLI to build, run, or debug coding agent automations (C# coded workflows, coded test cases, or AI-powered coding agents in UiPath Studio), see the [UiPath Coding Agents CLI](https://github.com/UiPath/cli) instead.
+The uipathcli project is a command line interface to simplify, script and automate API calls for UiPath services. The CLI works on Windows, Linux and macOS.
 
 <img src="https://raw.githubusercontent.com/UiPath/uipathcli/main/documentation/images/getting_started_uipath.gif" />
 
